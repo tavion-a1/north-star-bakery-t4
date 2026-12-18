@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Breads, pastries, cookies, and cakes with price ranges at North Star Bakery.">
+  <title>Our Products | North Star Bakery</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="media/bakery-logo_c.png" alt="North Star Bakery logo" width="150">
+    <h1>Our Products</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" aria-current="page">Our Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact and Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Fresh From Our Ovens</h2>
+      <p>Everything is baked in small batches each morning. Prices are ranges because sizes and flavors vary. To reserve something, send us a pre-order request. No online payment is needed.</p>
+      <figure>
+        <img src="media/bakery-signature-loaf_c.png" alt="Round rustic signature loaf with a flour-dusted crust resting on a striped kitchen towel" width="400">
+        <figcaption>Our Signature Loaf: a slow-fermented country loaf with a crackling crust and a soft, tangy crumb.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="breads-heading">
+      <h2 id="breads-heading">Breads</h2>
+      <img src="media/bakery-bread_c.png" alt="Freshly baked loaves of rustic bread cooling on a bakery shelf" width="400">
+      <p>Sourdough, whole wheat, seeded multigrain, and soft dinner rolls, all baked fresh each morning.</p>
+      <p>Price range: $6 to $9 per loaf; rolls $7 to $10 per half dozen.</p>
+      <ul class="item-list">
+        <li><span>Signature Loaf <strong>$9</strong></span> <button type="button" data-item="signature-loaf">Add to pre-order list</button></li>
+        <li><span>Classic Sourdough <strong>$8</strong></span> <button type="button" data-item="sourdough">Add to pre-order list</button></li>
+        <li><span>Whole Wheat Loaf <strong>$7</strong></span> <button type="button" data-item="whole-wheat">Add to pre-order list</button></li>
+        <li><span>Seeded Multigrain <strong>$8</strong></span> <button type="button" data-item="multigrain">Add to pre-order list</button></li>
+        <li><span>Dinner Rolls (half dozen) <strong>$8</strong></span> <button type="button" data-item="dinner-rolls">Add to pre-order list</button></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="pastries-heading">
+      <h2 id="pastries-heading">Pastries and Cookies</h2>
+      <img src="media/bakery-feature-small_c.png" alt="Assorted cookies and pastries displayed on wooden trays" width="400">
+      <p>Butter croissants, fruit danishes, scones, and chocolate chip cookies made with real butter.</p>
+      <p>Price range: $3 to $6 each; boxes of six $16 to $24.</p>
+      <ul class="item-list">
+        <li><span>Butter Croissant <strong>$4</strong></span> <button type="button" data-item="croissant">Add to pre-order list</button></li>
+        <li><span>Fruit Danish <strong>$5</strong></span> <button type="button" data-item="danish">Add to pre-order list</button></li>
+        <li><span>Scone <strong>$4</strong></span> <button type="button" data-item="scone">Add to pre-order list</button></li>
+        <li><span>Cookie Box (six) <strong>$20</strong></span> <button type="button" data-item="cookie-box">Add to pre-order list</button></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="cakes-heading">
+      <h2 id="cakes-heading">Cakes and Special Orders</h2>
+      <p>Celebration cakes, cupcakes, and party platters for birthdays, school events, and office gatherings. Please order at least 72 hours ahead.</p>
+      <p>Price range: cupcakes $4 to $5 each; cakes $35 to $85.</p>
+      <ul class="item-list">
+        <li><span>Cupcake <strong>$4.50</strong></span> <button type="button" data-item="cupcakes">Add to pre-order list</button></li>
+        <li><span>Celebration Cake <strong>from $45</strong></span> <button type="button" data-item="celebration-cake">Add to pre-order list</button></li>
+        <li><span>Party Platter <strong>$60</strong></span> <button type="button" data-item="party-platter">Add to pre-order list</button></li>
+      </ul>
+    </section>
+    <section aria-labelledby="list-heading" id="preorder-panel">
+      <h2 id="list-heading">My Pre-Order List</h2>
+      <p id="saved-count" aria-live="polite">0 items saved</p>
+      <p id="saved-empty">Your list is empty. Choose "Add to pre-order list" on any item to save it. Your list stays saved when you leave this page.</p>
+      <ul id="saved-list"></ul>
+      <div id="saved-actions" hidden>
+        <p><a href="contact.html">Send this list as a pre-order request</a></p>
+        <p><button type="button" id="clear-list">Clear my list</button></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery. Baked fresh every morning for our neighbors.</p>
+    <p>123 Maple Street, Durham, NC 27701 | (555) 555-0142 | <a href="contact.html">Place a pre-order</a></p>
+  </footer>
+</body>
+</html>

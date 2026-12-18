@@ -1,0 +1,395 @@
+/* North Star Bakery - Touchstone 3
+   Palette: cream #FFF8F0, brown #6B3E26, peach #D88C5A, charcoal #2F2A26
+   Fonts: Georgia (headings), Arial (body) */
+
+/* ---------- Base (mobile first) ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #2F2A26;
+  background-color: #FFF8F0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #6B3E26;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin: 0.5rem 0;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 3px solid #D88C5A;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin: 1rem 0 0.25rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: #6B3E26;
+  font-weight: bold;
+}
+
+a:hover,
+a:focus {
+  color: #2F2A26;
+  background-color: #D88C5A;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+audio {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+address {
+  font-style: normal;
+  margin-bottom: 1rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+  background-color: #6B3E26;
+  color: #FFF8F0;
+}
+
+header h1 {
+  color: #FFF8F0;
+}
+
+header img {
+  width: 110px;
+  border-radius: 0;
+}
+
+nav {
+  width: 100%;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 0.6rem 1rem;
+  color: #FFF8F0;
+  text-decoration: none;
+  border: 2px solid #D88C5A;
+  border-radius: 6px;
+}
+
+nav a:hover,
+nav a:focus,
+nav a[aria-current="page"] {
+  color: #2F2A26;
+  background-color: #D88C5A;
+}
+
+/* ---------- Main content ---------- */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+main section {
+  padding: 1rem;
+  background-color: #FFFFFF;
+  border: 1px solid #E8D5C4;
+  border-radius: 10px;
+}
+
+figure {
+  margin: 0 0 1rem;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: #6B3E26;
+}
+
+/* ---------- Form ---------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+fieldset {
+  margin: 0;
+  padding: 1rem;
+  border: 2px solid #D88C5A;
+  border-radius: 8px;
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: bold;
+  color: #6B3E26;
+}
+
+fieldset p {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0 0 1rem;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #2F2A26;
+  background-color: #FFFFFF;
+  border: 1px solid #6B3E26;
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: 3px solid #D88C5A;
+  outline-offset: 2px;
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #FFF8F0;
+  background-color: #6B3E26;
+  border: 2px solid #6B3E26;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  color: #2F2A26;
+  background-color: #D88C5A;
+  border-color: #D88C5A;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem;
+  text-align: center;
+  color: #FFF8F0;
+  background-color: #2F2A26;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a {
+  color: #D88C5A;
+}
+
+footer a:hover,
+footer a:focus {
+  color: #2F2A26;
+  background-color: #D88C5A;
+}
+
+/* ---------- Larger screens ---------- */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  header {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    padding: 1rem 2rem;
+  }
+
+  header h1 {
+    flex: 1;
+    margin-left: 1rem;
+  }
+
+  nav {
+    width: auto;
+  }
+
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+
+  main {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    align-content: flex-start;
+    padding: 2rem;
+  }
+
+  main section {
+    flex: 1 1 calc(50% - 1rem);
+    min-width: 300px;
+    padding: 1.5rem;
+  }
+
+  footer {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    text-align: left;
+  }
+}
+
+/* ---------- Interactive feature and validation (Touchstone 4) ---------- */
+.item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.item-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #FFF8F0;
+  border: 1px solid #E8D5C4;
+  border-radius: 6px;
+}
+
+.item-list button,
+#clear-list {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+button[aria-pressed="true"] {
+  color: #2F2A26;
+  background-color: #D88C5A;
+  border-color: #D88C5A;
+}
+
+#saved-list {
+  padding-left: 1.25rem;
+}
+
+#saved-count {
+  font-weight: bold;
+}
+
+.note {
+  padding: 0.6rem 0.8rem;
+  background-color: #FFF8F0;
+  border-left: 4px solid #D88C5A;
+  border-radius: 4px;
+}
+
+.error {
+  display: block;
+  min-height: 1.3em;
+  color: #A3201B;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.error:not(:empty)::before {
+  content: "Error: ";
+}
+
+input.invalid,
+select.invalid,
+textarea.invalid {
+  border: 2px solid #A3201B;
+}
+
+.success,
+.error-summary {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.success {
+  color: #2F2A26;
+  background-color: #EAD9C8;
+  border: 2px solid #6B3E26;
+}
+
+.error-summary {
+  color: #A3201B;
+  background-color: #FFFFFF;
+  border: 2px solid #A3201B;
+}

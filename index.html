@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neighborhood bakery offering handmade breads, pastries, and cakes with easy pre-orders.">
+  <title>North Star Bakery | Fresh Handmade Bread and Pastries</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="media/bakery-logo_c.png" alt="North Star Bakery logo" width="150">
+    <h1>Welcome to North Star Bakery</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="products.html">Our Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact and Pre-Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="welcome-heading">
+      <h2 id="welcome-heading">Fresh, Handmade, and Neighborly</h2>
+      <p>Step inside, breathe in the warm smell of fresh bread, and meet your neighborhood bakers. Everything we make is handmade in small batches, from the first morning loaves to the last evening cookies.</p>
+      <p>Press play to hear a short welcome from our team.</p>
+      <audio controls>
+        <source src="media/bakery-welcome_c.mp3" type="audio/mpeg">
+        <p>Your browser does not support audio. Welcome to North Star Bakery! We are a neighborhood bakery that bakes fresh bread and pastries every morning and loves helping families, commuters, and event planners.</p>
+      </audio>
+      <img src="media/bakery-storefront_c.png" alt="North Star Bakery storefront with a window full of fresh loaves, rolls, and pastries on wooden shelves" width="600">
+    </section>
+
+    <section aria-labelledby="known-heading">
+      <h2 id="known-heading">What We're Known For</h2>
+      <ul>
+        <li>Slow-fermented sourdough and rustic breads baked daily</li>
+        <li>Buttery pastries and cookies made by hand</li>
+        <li>Custom cakes and treat boxes for birthdays and community events</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured Item of the Week</h2>
+      <picture>
+        <source media="(min-width: 800px)" srcset="media/bakery-feature-large_c.png">
+        <source media="(max-width: 799px)" srcset="media/bakery-feature-small_c.png">
+        <img src="media/bakery-feature-small_c.png" alt="Trays of freshly baked cookies and pastries in a bakery display case" width="600">
+      </picture>
+      <h3>Pastry and Cookie Assortment</h3>
+      <p>This week, treat yourself to our assorted cookie and pastry tray. It is a favorite for office breakrooms and family gatherings. Pre-order by Thursday for weekend pickup.</p>
+    </section>
+
+    <section aria-labelledby="visit-heading">
+      <h2 id="visit-heading">Hours and Location</h2>
+      <address>North Star Bakery, 123 Maple Street, Durham, NC 27701</address>
+      <ul>
+        <li>Monday to Friday: 6:30 a.m. to 6:00 p.m.</li>
+        <li>Saturday: 7:00 a.m. to 4:00 p.m.</li>
+        <li>Sunday: 7:00 a.m. to 1:00 p.m.</li>
+      </ul>
+      <p><a href="contact.html">See full details and send us a pre-order request</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery. Baked fresh every morning for our neighbors.</p>
+    <p>123 Maple Street, Durham, NC 27701 | (555) 555-0142 | <a href="contact.html">Place a pre-order</a></p>
+  </footer>
+</body>
+</html>
